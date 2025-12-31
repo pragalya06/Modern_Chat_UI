@@ -1,0 +1,101 @@
+body {
+    margin: 0;
+    height: 100vh;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Segoe UI", sans-serif;
+}
+
+/* Chat Frame */
+.chat-frame {
+    width: 360px;
+    height: 520px;
+    backdrop-filter: blur(15px);
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 25px;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+    overflow: hidden;
+}
+
+/* Header */
+.chat-top {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 15px;
+    color: white;
+    background: rgba(0,0,0,0.2);
+}
+
+.profile {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: white;
+}
+
+.chat-top h4 {
+    margin: 0;
+}
+
+.chat-top span {
+    font-size: 12px;
+    color: #d4f4dd;
+}
+
+/* Chat Area */
+.chat-area {
+    flex: 1;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* Message bubbles */
+.bubble {
+    max-width: 70%;
+    padding: 10px 14px;
+    border-radius: 18px;
+    color: white;
+    font-size: 14px;
+}
+
+.left {
+    align-self: flex-start;
+    background: rgba(255,255,255,0.25);
+}
+
+.right {
+    align-self: flex-end;
+    background: rgba(0,0,0,0.4);
+}
+
+/* Input area */
+.chat-input {
+    display: flex;
+    padding: 12px;
+    background: rgba(0,0,0,0.25);
+}
+
+.chat-input input {
+    flex: 1;
+    border: none;
+    border-radius: 20px;
+    padding: 10px;
+    outline: none;
+}
+
+.chat-input button {
+    margin-left: 10px;
+    border: none;
+    width: 40px;
+    border-radius: 50%;
+    background: #00f2fe;
+    color: black;
+    cursor: pointer;
+}
